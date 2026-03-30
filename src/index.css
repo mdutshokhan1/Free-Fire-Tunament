@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-green: #00ff00;
+  --color-neon-blue: #00f3ff;
+  --color-neon-pink: #ff00ff;
+  --color-dark-bg: #0a0a0a;
+  --color-dark-surface: #151515;
+  --color-dark-border: #252525;
+  --font-display: "Anton", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-white font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .neon-glow-green {
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.3), 0 0 20px rgba(0, 255, 0, 0.1);
+  }
+  .neon-glow-blue {
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.3), 0 0 20px rgba(0, 243, 255, 0.1);
+  }
+  .neon-text-green {
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+  }
+  .neon-text-blue {
+    text-shadow: 0 0 5px rgba(0, 243, 255, 0.5);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    height: 2px;
+  }
+  .no-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .no-scrollbar::-webkit-scrollbar-thumb {
+    background: #252525;
+    border-radius: 10px;
+  }
+  .no-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #00ff00;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #252525 transparent;
+  }
+}
